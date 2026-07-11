@@ -1,5 +1,5 @@
 async function displayData() {
-    let res=await fetch("http://localhost:3000/student")
+    let res=await fetch("https://user-admin-dwdk.onrender.com/student")
     try {
         if(!res.ok){
             throw new Error("Data Not Getting");
