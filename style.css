@@ -1,0 +1,118 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial, Helvetica, sans-serif;
+}
+
+body{
+    background:#f5f7fb;
+    padding:40px;
+}
+
+/*--------------------*/
+/* Input Section */
+/*--------------------*/
+
+input[type="text"]{
+    width:300px;
+    padding:12px;
+    margin:10px 0;
+    border:1px solid #ccc;
+    border-radius:8px;
+    outline:none;
+    font-size:16px;
+    transition:.3s;
+}
+
+input[type="text"]:focus{
+    border-color:#0077ff;
+    box-shadow:0 0 5px rgba(0,119,255,.4);
+}
+
+button{
+    padding:10px 18px;
+    border:none;
+    border-radius:8px;
+    cursor:pointer;
+    font-size:15px;
+    transition:.3s;
+    margin-top:10px;
+}
+
+button:hover{
+    transform:scale(1.05);
+}
+
+/* Save Button */
+
+button[onclick="savedata()"]{
+    background:#0077ff;
+    color:white;
+}
+
+button[onclick="savedata()"]:hover{
+    background:#005fcc;
+}
+
+/*--------------------*/
+/* Cards */
+/*--------------------*/
+
+#container{
+    margin-top:35px;
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(260px,1fr));
+    gap:25px;
+}
+
+/* Card */
+
+.card{
+    background:white;
+    padding:20px;
+    border-radius:12px;
+    box-shadow:0 5px 15px rgba(0,0,0,.1);
+    text-align:center;
+    transition:.3s;
+}
+
+.card:hover{
+    transform:translateY(-5px);
+}
+
+.card img{
+    width:120px;
+    height:120px;
+    border-radius:50%;
+    object-fit:cover;
+    margin:15px 0;
+}
+
+.card p{
+    margin:10px 0;
+    font-size:17px;
+}
+
+/* Delete Button */
+
+.delete{
+    background:#e53935;
+    color:white;
+    margin-right:10px;
+}
+
+.delete:hover{
+    background:#c62828;
+}
+
+/* Edit Button */
+
+.edit{
+    background:#43a047;
+    color:white;
+}
+
+.edit:hover{
+    background:#2e7d32;
+}

@@ -1,0 +1,80 @@
+{
+  "student": [
+    {
+      "name": "Egg Biryani",
+      "image": "https://spicecravings.com/wp-content/uploads/2020/10/Egg-Biryani-Featured-1-500x500.jpg",
+      "id": "1"
+    },
+    {
+      "name": "Mutton Biryani",
+      "image": "https://www.foodiaq.com/wp-content/uploads/2025/05/Mutton-biryani.jpg",
+      "id": "2"
+    },
+    {
+      "name": "Burger",
+      "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ772MF1jexhULocPnJyS14OpzXFHjX8WAdyDZHAT6fAaQpqoGI6Rp3KKA&s=10",
+      "id": "3"
+    },
+    {
+      "name": "Puri",
+      "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTaEnigY6j2MgZ2NcIEe9sxEPzl7ySAgsJ2w5SMiB5a-1A4P7ok2cYwBFvO&s=10",
+      "id": "4"
+    },
+    {
+      "name": "Mysore Bonda",
+      "image": "https://www.indianhealthyrecipes.com/wp-content/uploads/2016/04/mysore-bonda-1-500x500.jpg",
+      "id": "efe4"
+    },
+    {
+      "name": "Sravanthi",
+      "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ_65eLEwDZm88Q2AC2vGLioCmYZyRsf9QHfzfhFJlTGA&s",
+      "id": "ddfFwb93sKA"
+    },
+    {
+      "name": "Chicken Biryani",
+      "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTPrukrqsnBt9kyQ85FbHU3VZrJ2N-PEld1ej3UsqOxVo1MRPISM2V4CMK_&s=10",
+      "id": "n35cTJRlOYc"
+    },
+    {
+      "name": "Shawarma",
+      "image": "https://www.simplyquinoa.com/wp-content/uploads/2023/05/chicken-shawarma-gyros-9.jpg",
+      "id": "oJLXJ0Ant3A"
+    },
+    {
+      "name": "Pizza",
+      "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ68hfEvWD5m9W2GeUKAPS2YPNaHjPtTU153qDvZulKcsRPfvzz1hiv6mo&s=10",
+      "id": "wL6Fo_0Xvfw"
+    },
+    {
+      "name": "Mandi",
+      "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSo4yycyyOLCQBsgvU9jlBmTsIHyThy_SULtP6aU-go5VR9A9JhTDQafpk&s=10",
+      "id": "O8aziqVNdq8"
+    },
+    {
+      "name": "Paneer",
+      "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRsZlec-fOwbnbGbFcTL83DJ4SI0SfrSx9KBoOEkYXOvlc54JpjWGgwGv4&s=10",
+      "id": "xgJeded40o4"
+    },
+    {
+      "name": "Momos",
+      "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT6kmsqUXbR8poVI0igi-e0lRVA48lNv9wmATbWiZNMgaUhl7QAFd1CMPqZ&s=10",
+      "id": "CSNuTcf5GtA"
+    },
+    {
+      "name": "French Fries",
+      "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQRWEO6wEtIhzqcc3OBSGJEz2Q1neFSVA6qCGnVwZ0TtGYYuvfgb9lGRdg&s=10",
+      "id": "dpxHOrSAJG8"
+    },
+    {
+      "name": "KFC Fried Chicken",
+      "image": "https://www.yummytummyaarthi.com/wp-content/uploads/2023/08/kfc-chicken-1.jpeg",
+      "id": "zsORgzgIgE8"
+    },
+    {
+      "name": "Chicken Parota",
+      "image": "https://i.ytimg.com/vi/ypEWQZBq-yo/hq720.jpg?sqp=-oaymwEhCK4FEIIDSFryq4qpAxMIARUAAAAAGAElAADIQj0AgKJD&rs=AOn4CLAABmrdEyeyA48xljx8Tm2Kz2hZyQ",
+      "id": "s9WOj5RSmt8"
+    }
+  ],
+  "$schema": "./node_modules/json-server/schema.json"
+}
