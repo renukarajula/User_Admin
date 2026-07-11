@@ -1,4 +1,4 @@
-*{
+/* *{
     margin:0;
     padding:0;
     box-sizing:border-box;
@@ -8,13 +8,13 @@
 body{
     background:#f5f7fb;
     padding:40px;
-}
+} */
 
 /*--------------------*/
 /* Input Section */
 /*--------------------*/
 
-input[type="text"]{
+/* input[type="text"]{
     width:300px;
     padding:12px;
     margin:10px 0;
@@ -23,14 +23,14 @@ input[type="text"]{
     outline:none;
     font-size:16px;
     transition:.3s;
-}
+} */
 
-input[type="text"]:focus{
+/* input[type="text"]:focus{
     border-color:#0077ff;
     box-shadow:0 0 5px rgba(0,119,255,.4);
-}
+} */
 
-button{
+/* button{
     padding:10px 18px;
     border:none;
     border-radius:8px;
@@ -38,75 +38,220 @@ button{
     font-size:15px;
     transition:.3s;
     margin-top:10px;
-}
+} */
 
-button:hover{
+/* button:hover{
     transform:scale(1.05);
-}
+} */
 
 /* Save Button */
 
-button[onclick="savedata()"]{
+/* button[onclick="savedata()"]{
     background:#0077ff;
     color:white;
-}
+} */
 
-button[onclick="savedata()"]:hover{
+/* button[onclick="savedata()"]:hover{
     background:#005fcc;
-}
+} */
 
 /*--------------------*/
 /* Cards */
 /*--------------------*/
 
-#container{
+/* #container{
     margin-top:35px;
     display:grid;
     grid-template-columns:repeat(auto-fit,minmax(260px,1fr));
     gap:25px;
-}
+} */
 
 /* Card */
 
-.card{
+/* .card{
     background:white;
     padding:20px;
     border-radius:12px;
     box-shadow:0 5px 15px rgba(0,0,0,.1);
     text-align:center;
     transition:.3s;
-}
+} */
 
-.card:hover{
+/* .card:hover{
     transform:translateY(-5px);
-}
+} */
 
-.card img{
+/* .card img{
     width:120px;
     height:120px;
     border-radius:50%;
     object-fit:cover;
     margin:15px 0;
-}
+} */
 
-.card p{
+/* .card p{
     margin:10px 0;
     font-size:17px;
-}
+} */
 
 /* Delete Button */
 
-.delete{
+/* .delete{
     background:#e53935;
     color:white;
     margin-right:10px;
+} */
+
+/* .delete:hover{
+    background:#c62828;
+} */
+
+/* Edit Button */
+
+/* .edit{
+    background:#43a047;
+    color:white;
+} */
+
+/* .edit:hover{
+    background:#2e7d32;
+} */
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+body{
+    background:linear-gradient(135deg,#fff3e0,#ffe0b2,#fff8e1);
+    min-height:100vh;
+    padding:40px;
+}
+
+/* ================= HEADER ================= */
+
+.header{
+    text-align:center;
+    margin-bottom:35px;
+}
+
+.header h1{
+    font-size:42px;
+    color:#e65100;
+    margin-bottom:10px;
+}
+
+.header p{
+    color:#555;
+    font-size:18px;
+}
+
+/* ================= FORM ================= */
+
+.form-container{
+    width:420px;
+    margin:0 auto 40px;
+    background:white;
+    padding:30px;
+    border-radius:18px;
+    box-shadow:0 10px 25px rgba(0,0,0,.12);
+    display:flex;
+    flex-direction:column;
+    gap:18px;
+}
+
+input[type="text"]{
+    width:100%;
+    padding:14px;
+    border:1px solid #ddd;
+    border-radius:10px;
+    font-size:16px;
+    outline:none;
+    transition:.3s;
+}
+
+input[type="text"]:focus{
+    border-color:#ff9800;
+    box-shadow:0 0 8px rgba(255,152,0,.3);
+}
+
+button{
+    padding:14px;
+    border:none;
+    border-radius:10px;
+    cursor:pointer;
+    font-size:16px;
+    font-weight:bold;
+    transition:.3s;
+}
+
+button:hover{
+    transform:translateY(-2px);
+}
+
+button[onclick="savedata()"]{
+    background:#ff6f00;
+    color:white;
+}
+
+button[onclick="savedata()"]:hover{
+    background:#e65100;
+}
+
+/* ================= CARDS ================= */
+
+#container{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(280px,1fr));
+    gap:25px;
+}
+
+.card{
+    background:white;
+    border-radius:18px;
+    padding:25px;
+    text-align:center;
+    box-shadow:0 8px 20px rgba(0,0,0,.12);
+    transition:.3s;
+}
+
+.card:hover{
+    transform:translateY(-8px);
+}
+
+.card img{
+    width:170px;
+    height:170px;
+    object-fit:cover;
+    border-radius:50%;
+    border:5px solid #ffe0b2;
+    margin-bottom:20px;
+}
+
+.card p{
+    margin:8px 0;
+    font-size:17px;
+    color:#333;
+}
+
+/* ================= BUTTONS ================= */
+
+.delete,
+.edit{
+    width:120px;
+    margin:10px 5px 0;
+}
+
+.delete{
+    background:#ef5350;
+    color:white;
 }
 
 .delete:hover{
-    background:#c62828;
+    background:#d32f2f;
 }
-
-/* Edit Button */
 
 .edit{
     background:#43a047;
@@ -115,4 +260,33 @@ button[onclick="savedata()"]:hover{
 
 .edit:hover{
     background:#2e7d32;
+}
+
+/* ================= MOBILE ================= */
+
+@media(max-width:600px){
+
+    body{
+        padding:20px;
+    }
+
+    .form-container{
+        width:100%;
+    }
+
+    .header h1{
+        font-size:30px;
+    }
+
+    .card img{
+        width:140px;
+        height:140px;
+    }
+
+    .delete,
+    .edit{
+        width:100%;
+        margin-top:10px;
+    }
+
 }

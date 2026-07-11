@@ -1,4 +1,4 @@
-<!DOCTYPE html>
+<!-- <!DOCTYPE html>
 <html lang="en">
 
 <head>
@@ -17,6 +17,43 @@
     <div id="container"></div>
 
     <script src="./admin.js"></script>
+</body>
+
+</html> -->
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Food Management Dashboard</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <div class="header">
+        <h1>🍽️ Food Management Dashboard</h1>
+        <p>Manage your delicious food collection</p>
+    </div>
+
+    <div class="form-container">
+
+        <input type="hidden" id="id">
+
+        <input type="text" placeholder="Enter Food Name" id="name">
+
+        <input type="text" placeholder="Enter Food Image URL" id="image">
+
+        <button onclick="savedata()">Save Food</button>
+
+    </div>
+
+    <div id="container"></div>
+
+    <script src="./admin.js"></script>
+
 </body>
 
 </html>
